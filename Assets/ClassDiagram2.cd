@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DataExchangeScript">
+    <Position X="16" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Data\DataExchangeScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResultsList">
+    <Position X="16" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Data\ResultsList.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResultsDataHolder">
+    <Position X="17.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Data\ResultsDataHolder.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResultYieldScript">
+    <Position X="17.75" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEEAEAAAAAAIAAAAAQAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Data\ResultYieldScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ExplosionTriggerScript">
+    <Position X="10.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAABAAAIAgAAAAAAAAAAAAAAAAAAACAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Entities\ExplosionTriggerScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HoverScript">
+    <Position X="14" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAgAAACAQAAAECCAIAAAAEAAAAAAAIAAAAEAYAEA=</HashCode>
+      <FileName>Assets\Scripts\Entities\HoverScript.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="levelManager" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="TargetScript">
+    <Position X="12.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAIAAAAAAAgQAAAAAAAAAAAAACAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Entities\TargetScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResultAlertScript">
+    <Position X="10.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAQAAAAAAAAAAAAAAAAAAAEAAAAAAAAEAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Entities\ResultAlertScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WingRotationScript">
+    <Position X="12.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Entities\WingRotationScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MainMenuScript">
+    <Position X="1.5" Y="1.5" Width="1.5" />
+    <AssociationLine Name="scoreGraph" Type="WindowGraph" FixedFromPoint="true">
+      <Path>
+        <Point X="1.812" Y="6.646" />
+        <Point X="1.812" Y="7.5" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AABAEAAkAiAAQAAAAAChAIAAAAABAABAAOgBAQDAADA=</HashCode>
+      <FileName>Assets\Scripts\Main Menu Scripts\MainMenuScript.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="difficultyManager" />
+      <Field Name="scoreGraph" />
+      <Field Name="timeGraph" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="DifficultyManager">
+    <Position X="4.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAQAAAAAAAAAAAAFAAAAAAAAAAAAAQEA=</HashCode>
+      <FileName>Assets\Scripts\Managers\DifficultyManager.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="instance" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="LevelManager">
+    <Position X="6.25" Y="1.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>EgQQFMgRBBAACAgBIEAYIgABgCAAASMEEIACQQgRAEY=</HashCode>
+      <FileName>Assets\Scripts\Managers\LevelManager.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="keyInput" />
+      <Field Name="alertScript" />
+      <Field Name="pauseScript" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="PlayerMovement">
+    <Position X="12.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAQAAAgAAKAAAQPAAAAAAAgAAAAQIQAIAQSAICAACAA=</HashCode>
+      <FileName>Assets\Scripts\Player\PlayerMovement.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MouseMovement">
+    <Position X="14" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAYAAAACAQAAAAAAAAAAAgAABAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Player\MouseMovement.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CameraOrbitScript">
+    <Position X="3.25" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\UI\CameraOrbitScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MainMenuResultsScript">
+    <Position X="3.25" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAAAEA=</HashCode>
+      <FileName>Assets\Scripts\UI\MainMenuResultsScript.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="bestResults" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="PauseScript">
+    <Position X="10.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAgEAgCAAAAAAAAABQAAAARAAAAAACIAgAAAQgAKgA=</HashCode>
+      <FileName>Assets\Scripts\UI\PauseScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowGraph">
+    <Position X="1.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACAAQCAAAAAAAAAAAAAQAAAAAJAAAAAIAAEA=</HashCode>
+      <FileName>Assets\Scripts\UI\WindowGraph.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ScreenShakeScript">
+    <Position X="17.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAg=</HashCode>
+      <FileName>Assets\Scripts\ScreenShakeScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TMPro.TextMeshProUGUI" Collapsed="true">
+    <Position X="4.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
